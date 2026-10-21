@@ -31,7 +31,7 @@ services:
     network_mode: host
     container_name: php-fpm
   mariadb:
-    image: mariadb:11.8
+    image: mariadb:12.3
     restart: always
     volumes:
       - mariadb:/var/lib/mysql
