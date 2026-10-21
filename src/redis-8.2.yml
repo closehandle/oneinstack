@@ -1,8 +1,0 @@
-services:
-  redis-8.2:
-    image: redis:8.2
-    restart: always
-    environment:
-      - TZ=Asia/Shanghai
-    network_mode: host
-    container_name: redis-8.2

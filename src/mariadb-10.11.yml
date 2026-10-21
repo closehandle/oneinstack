@@ -1,16 +1,16 @@
 volumes:
-  mariadb-10.11:
+  mariadb:
     external: false
-    name: mariadb-10.11
+    name: mariadb
 
 services:
-  mariadb-10.11:
+  mariadb:
     image: mariadb:10.11
     restart: always
     volumes:
-      - mariadb-10.11:/var/lib/mysql
+      - mariadb:/var/lib/mysql
     environment:
       - TZ=Asia/Shanghai
       - MARIADB_ROOT_PASSWORD=oneinstack
     network_mode: host
-    container_name: mariadb-10.11
+    container_name: mariadb
